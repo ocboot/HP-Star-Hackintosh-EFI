@@ -1,0 +1,50 @@
+{
+  "repo": "HP-Star-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP Star",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP Star (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "star"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/星/星14 Pavilion Laptop 14 ce0xxx",
+      "slug": "hp-14-pavilion-laptop-14-ce0xxx-efi",
+      "title_en": "HP Pavilion 14 Pavilion Laptop 14 ce0xxx",
+      "folder": "HP-Pavilion-14-Pavilion-Laptop-14-ce0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/星/星15 Laptop 15s du1xxx",
+      "slug": "hp-15-laptop-15s-du1xxx-efi",
+      "title_en": "HP Pavilion 15 Laptop 15s du1xxx",
+      "folder": "HP-Pavilion-15-Laptop-15s-du1xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/星/星15 Laptop 15s dy0xxx",
+      "slug": "hp-15-laptop-15s-dy0xxx-efi",
+      "title_en": "HP Pavilion 15 Laptop 15s dy0xxx",
+      "folder": "HP-Pavilion-15-Laptop-15s-dy0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/星/星15 Laptop 15s fq1xxx",
+      "slug": "hp-15-laptop-15s-fq1xxx-efi",
+      "title_en": "HP Pavilion 15 Laptop 15s fq1xxx",
+      "folder": "HP-Pavilion-15-Laptop-15s-fq1xxx",
+      "version": "1.0.8"
+    }
+  ]
+}
