@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **HP Pavilion 14 Pavilion Laptop 14 ce0xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-14-Pavilion-Laptop-14-ce0xxx-EFI.7z) · [Details](https://ocboot.com/hp-14-pavilion-laptop-14-ce0xxx-efi/)
-- **HP Pavilion 15 Laptop 15s du1xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-du1xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-du1xxx-efi/)
-- **HP Pavilion 15 Laptop 15s dy0xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-dy0xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-dy0xxx-efi/)
-- **HP Pavilion 15 Laptop 15s fq1xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-fq1xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-fq1xxx-efi/)
+- **HP Pavilion 14 Pavilion Laptop 14 ce0xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-14-Pavilion-Laptop-14-ce0xxx-EFI.7z) · [Details](https://ocboot.com/hp-14-pavilion-laptop-14-ce0xxx-hackintosh-efi/)
+- **HP Pavilion 15 Laptop 15s du1xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-du1xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-du1xxx-hackintosh-efi/)
+- **HP Pavilion 15 Laptop 15s dy0xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-dy0xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-dy0xxx-hackintosh-efi/)
+- **HP Pavilion 15 Laptop 15s fq1xxx** — [EFI Download](https://github.com/ocboot/HP-Star-Hackintosh-EFI/releases/download/latest/HP-Pavilion-15-Laptop-15s-fq1xxx-EFI.7z) · [Details](https://ocboot.com/hp-15-laptop-15s-fq1xxx-hackintosh-efi/)
 
 ## Installation Guide
 
